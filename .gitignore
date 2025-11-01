@@ -1,5 +1,19 @@
 .streamlit/secrets.toml
 
+# Project-specific
+*.mp4
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.avi
+*.mov
+temp_*
+*_temp_*
+downloaded_videos/
+processed_videos/
+celebrity_clips/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]

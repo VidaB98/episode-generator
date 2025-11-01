@@ -1,1 +1,15 @@
 streamlit
+moviepy
+pydub
+librosa
+numpy
+google-api-python-client
+yt-dlp
+soundfile
+scipy
+opencv-python
+pillow
+speechrecognition
+pocketsphinx
+webrtcvad
+ffmpeg-python
